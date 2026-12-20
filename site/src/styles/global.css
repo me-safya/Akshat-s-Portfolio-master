@@ -303,6 +303,8 @@ article:hover .title-shimmer {
 .flip-word {
   display: inline-block;
   color: var(--color-se-purple);
+  /* Kalam is loaded only for the letters of नमस्ते, so the Latin greetings keep the normal font */
+  font-family: "Kalam", var(--font-sans);
   transition:
     opacity 0.42s ease,
     transform 0.42s ease,

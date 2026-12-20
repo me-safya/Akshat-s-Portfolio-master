@@ -29,7 +29,7 @@ export const content = {
     ],
     hero: {
       eyebrow: "Tech Lead at Omterra (formerly Siemens Energy)",
-      greetings: ["Hey there!", "Servus!", "Namaste!"],
+      greetings: ["Hey there!", "Servus!", "नमस्ते!"],
       iam: "I'm",
       intro:
         "Berlin-based data wrangler. I take messy SAP and PLM data, give it a good scrub on Snowflake, and turn it into Streamlit apps and dashboards the Gas Insulated Switchgear team actually likes using. Background in data analysis, machine learning, and electronics. I work AI-native, so ideas go from napkin to working product embarrassingly fast.",
@@ -214,7 +214,7 @@ export const content = {
     ],
     hero: {
       eyebrow: "Tech Lead bei Omterra (ehemals Siemens Energy)",
-      greetings: ["Servus!", "Hey!", "Namaste!", "Moin!"],
+      greetings: ["Servus!", "Hey!", "नमस्ते!", "Moin!"],
       iam: "Ich bin",
       intro:
         "Datenbändiger aus Berlin. Ich nehme chaotische SAP- und PLM-Daten, schrubbe sie auf Snowflake ordentlich durch und baue daraus Streamlit-Apps und Dashboards, die das Team für gasisolierte Schaltanlagen tatsächlich gern benutzt. Hintergrund in Datenanalyse, Machine Learning und Elektronik. Ich arbeite KI-nativ – Ideen werden bei mir peinlich schnell vom Bierdeckel zum fertigen Produkt.",
