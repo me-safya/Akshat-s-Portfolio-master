@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import Analytics from "@vercel/analytics/astro";
 
 const { title, description, lang = "en" } = Astro.props;
 ---
@@ -20,5 +21,6 @@ const { title, description, lang = "en" } = Astro.props;
 	</head>
 	<body>
 		<slot />
+		<Analytics />
 	</body>
 </html>
