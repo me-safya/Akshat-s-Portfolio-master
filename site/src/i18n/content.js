@@ -77,17 +77,17 @@ export const content = {
       items: [
         {
           title: "OneTrack",
-          body: "An internal data product built on Snowflake and Streamlit, designing and implementing both the data pipelines and application layer.",
+          body: "Every part in one place, and zero \"wait, which spreadsheet was that in?\" moments. An internal data product on Snowflake and Streamlit where I build the whole thing, from the data pipelines in the basement to the app people actually click around in.",
           tags: ["Snowflake", "Streamlit", "Snowpark"],
         },
         {
           title: "SupplierLens",
-          body: "Tracks delivery-reliability KPIs such as Liefertreue and Wunschtermintreue for 30 suppliers, built on Snowflake views over SAP MM purchasing data and already in use by the team.",
+          body: "Keeps an eye on 30 suppliers and politely asks: did you deliver on time, and did you deliver when we actually wanted it? (That's Liefertreue and Wunschtermintreue, for the German speakers.) Built on Snowflake views over SAP MM purchasing data and already in use by the team. No supplier has complained. Yet.",
           tags: ["Snowflake", "SQL", "SAP MM"],
         },
         {
           title: "PLM Data Integration",
-          body: "Scoping the extraction of Oracle Agile PLM data into Snowflake for the product management team.",
+          body: "Mission: break Oracle Agile PLM data out of its old home and move it into Snowflake, where it can finally hang out with the rest of the data. Currently scoping it out for the product management team (aka lots of boxes and arrows).",
           tags: ["Snowflake", "Oracle Agile PLM"],
         },
       ],
@@ -262,17 +262,17 @@ export const content = {
       items: [
         {
           title: "OneTrack",
-          body: "Ein internes Datenprodukt auf Snowflake und Streamlit. Ich verantworte sowohl die Datenpipelines als auch die Anwendungsebene.",
+          body: "Alle Teile an einem Ort und nie wieder \"Moment, in welcher Excel stand das nochmal?\". Ein internes Datenprodukt auf Snowflake und Streamlit, das ich komplett baue – von den Datenpipelines im Keller bis zur App, in der die Leute tatsächlich rumklicken.",
           tags: ["Snowflake", "Streamlit", "Snowpark"],
         },
         {
           title: "SupplierLens",
-          body: "Misst Liefer-KPIs wie Liefertreue und Wunschtermintreue für 30 Lieferanten – auf Basis von Snowflake-Views über SAP-MM-Einkaufsdaten und bereits im Einsatz im Team.",
+          body: "Behält 30 Lieferanten im Blick und fragt höflich nach: Pünktlich geliefert? Und auch dann, wann wir es wirklich wollten? (Kurz: Liefertreue und Wunschtermintreue.) Gebaut auf Snowflake-Views über SAP-MM-Einkaufsdaten und schon im Team im Einsatz. Beschwert hat sich noch kein Lieferant. Noch nicht.",
           tags: ["Snowflake", "SQL", "SAP MM"],
         },
         {
           title: "PLM-Datenintegration",
-          body: "Konzeption der Extraktion von Oracle-Agile-PLM-Daten nach Snowflake für das Produktmanagement.",
+          body: "Mission: Oracle-Agile-PLM-Daten aus ihrem alten Zuhause befreien und nach Snowflake umziehen, wo sie endlich mit den anderen Daten abhängen können. Gerade in der Konzeptphase fürs Produktmanagement (aka sehr viele Kästchen und Pfeile).",
           tags: ["Snowflake", "Oracle Agile PLM"],
         },
       ],
