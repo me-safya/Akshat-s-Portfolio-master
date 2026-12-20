@@ -1236,3 +1236,45 @@ footer {
     font-size: 8px;
   }
 }
+
+/* Phones and tablets: photo sits to the right of the greeting instead of above everything */
+@media (max-width: 1023px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "pill pill"
+      "name photo"
+      "intro intro"
+      "cta cta";
+    column-gap: 1.25rem;
+    row-gap: 0;
+  }
+
+  .hero-text {
+    display: contents;
+  }
+
+  .hero-pill {
+    grid-area: pill;
+    justify-self: start;
+  }
+
+  .hero-name {
+    grid-area: name;
+    align-self: center;
+  }
+
+  .hero-photo {
+    grid-area: photo;
+    align-self: center;
+    margin-right: 0.5rem;
+  }
+
+  .hero-intro {
+    grid-area: intro;
+  }
+
+  .hero-cta {
+    grid-area: cta;
+  }
+}
