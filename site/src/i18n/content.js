@@ -147,22 +147,22 @@ export const content = {
       title: "Side Quests",
       items: [
         {
-          title: "Sales Performance Dashboard",
+          title: "Show Me the Money Dashboard",
           body: "Interactive Power BI dashboard tracking monthly sales, regional performance, and product profitability, with DAX measures for year-over-year growth and running totals.",
           tags: ["Power BI", "DAX", "Power Query", "SQL"],
         },
         {
-          title: "Machine Learning Health Analyzer",
+          title: "Dr. Arduino Will See You Now",
           body: "Arduino UNO sensor rig feeding real-time health parameters into a logistic regression model, reaching 80% accuracy in assessing health status.",
           tags: ["Applied Machine Learning", "Python", "Scikit-Learn", "Arduino", "Jupyter"],
         },
         {
-          title: "Stock Market Forecasting Model",
+          title: "Crystal Ball for Stocks",
           body: "Regression-based forecasting on historical market data, with feature engineering and PCA for dimensionality reduction.",
           tags: ["Applied Machine Learning", "Python", "Statsmodels", "PCA", "Jupyter", "Git"],
         },
         {
-          title: "This Website",
+          title: "You Are Here 📍",
           body: "Rebuilt from scratch in Astro with an EN/DE toggle, scroll-driven effects, and a live skill explorer, developed AI-native from the first line of code. Latest update: shipped at 1 a.m. over a voice call.",
           tags: ["Astro", "AI-Native Development", "Git"],
         },
@@ -331,22 +331,22 @@ export const content = {
       title: "Nebenquests",
       items: [
         {
-          title: "Sales-Performance-Dashboard",
+          title: "Wo ist das Geld? Dashboard",
           body: "Interaktives Power-BI-Dashboard zu Monatsumsätzen, regionaler Performance und Produktprofitabilität, mit DAX-Kennzahlen für Vorjahresvergleiche und kumulierte Werte.",
           tags: ["Power BI", "DAX", "Power Query", "SQL"],
         },
         {
-          title: "Machine-Learning-Gesundheitsanalyse",
+          title: "Dr. Arduino hat jetzt Sprechstunde",
           body: "Arduino-UNO-Sensorik liefert Gesundheitsparameter in Echtzeit an ein logistisches Regressionsmodell mit 80 % Genauigkeit.",
           tags: ["Angewandtes Machine Learning", "Python", "Scikit-Learn", "Arduino", "Jupyter"],
         },
         {
-          title: "Aktienmarkt-Prognosemodell",
+          title: "Glaskugel für Aktien",
           body: "Regressionsbasierte Prognosen auf historischen Marktdaten, mit Feature Engineering und PCA zur Dimensionsreduktion.",
           tags: ["Angewandtes Machine Learning", "Python", "Statsmodels", "PCA", "Jupyter", "Git"],
         },
         {
-          title: "Diese Website",
+          title: "Du bist hier 📍",
           body: "Von Grund auf neu mit Astro gebaut, mit EN/DE-Umschaltung, scrollgesteuerten Effekten und einem Live-Skill-Explorer – von der ersten Codezeile an KI-nativ entwickelt. Letztes Update: um 1 Uhr nachts per Sprachanruf live gestellt.",
           tags: ["Astro", "KI-native Entwicklung", "Git"],
         },
