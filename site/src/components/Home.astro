@@ -140,56 +140,8 @@ const tagChip =
     </div>
   </section>
 
-  <!-- Page 2: toolkit -->
-  <section id="skills" class="border-y border-se-line bg-se-tint/40">
-    <div class="mx-auto w-full max-w-5xl px-6 py-10">
-      <div class="flex flex-wrap items-end justify-between gap-4">
-        <h2 data-reveal="left" class="heading text-3xl font-semibold tracking-tight">{t.skills.title}</h2>
-        <p data-reveal style="--reveal-delay: 200ms" class="text-sm text-se-muted">{t.skills.hint}</p>
-      </div>
-      <div class="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        {t.skills.groups.map((group, gi) => (
-          <div data-reveal="scale" style={`--reveal-delay: ${150 + gi * 120}ms`} class:list={["flex", group.wide && "md:col-span-2"]}>
-            <article data-spotlight class="toolkit-card">
-              <div aria-hidden="true" class="toolkit-glow"></div>
-              <div class="relative flex items-start gap-3">
-                <span class="toolkit-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" set:html={groupIcons[group.id]} />
-                </span>
-                <div>
-                  <h3 class="font-semibold">{group.name}</h3>
-                  <p class="text-sm text-se-muted">{group.desc}</p>
-                </div>
-              </div>
-              <div class:list={["relative mt-5 grid gap-1.5", group.wide && "sm:grid-cols-2 sm:gap-x-3"]}>
-                {group.items.map((skill) => {
-                  const key = skillKey(skill);
-                  return usedSkills.has(key) ? (
-                    <button type="button" data-skill={key} data-label={skill} aria-pressed="false" class="skill-tile skill-chip">
-                      <SkillLogo name={skill} />
-                      <span class="min-w-0 leading-snug">{skill}</span>
-                      <svg aria-hidden="true" class="skill-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M5 12h14" />
-                        <path d="M13 6l6 6-6 6" />
-                      </svg>
-                    </button>
-                  ) : (
-                    <div class="skill-tile skill-tile-static">
-                      <SkillLogo name={skill} />
-                      <span class="min-w-0 leading-snug">{skill}</span>
-                    </div>
-                  );
-                })}
-              </div>
-            </article>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- Page 3: journey — experience timeline beside education -->
-  <section id="experience">
+  <!-- Page 2: journey — experience timeline beside education -->
+  <section id="experience" class="border-t border-se-line">
     <div class="mx-auto grid w-full max-w-5xl gap-14 px-6 py-16 lg:grid-cols-3">
       <div class="lg:col-span-2">
         <h2 data-reveal="left" class="heading text-3xl font-semibold tracking-tight">{t.experience.title}</h2>
@@ -245,6 +197,54 @@ const tagChip =
           ))}
         </ul>
       </aside>
+    </div>
+  </section>
+
+  <!-- Page 3: toolkit -->
+  <section id="skills" class="border-y border-se-line bg-se-tint/40">
+    <div class="mx-auto w-full max-w-5xl px-6 py-10">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <h2 data-reveal="left" class="heading text-3xl font-semibold tracking-tight">{t.skills.title}</h2>
+        <p data-reveal style="--reveal-delay: 200ms" class="text-sm text-se-muted">{t.skills.hint}</p>
+      </div>
+      <div class="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        {t.skills.groups.map((group, gi) => (
+          <div data-reveal="scale" style={`--reveal-delay: ${150 + gi * 120}ms`} class:list={["flex", group.wide && "md:col-span-2"]}>
+            <article data-spotlight class="toolkit-card">
+              <div aria-hidden="true" class="toolkit-glow"></div>
+              <div class="relative flex items-start gap-3">
+                <span class="toolkit-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" set:html={groupIcons[group.id]} />
+                </span>
+                <div>
+                  <h3 class="font-semibold">{group.name}</h3>
+                  <p class="text-sm text-se-muted">{group.desc}</p>
+                </div>
+              </div>
+              <div class:list={["relative mt-5 grid gap-1.5", group.wide && "sm:grid-cols-2 sm:gap-x-3"]}>
+                {group.items.map((skill) => {
+                  const key = skillKey(skill);
+                  return usedSkills.has(key) ? (
+                    <button type="button" data-skill={key} data-label={skill} aria-pressed="false" class="skill-tile skill-chip">
+                      <SkillLogo name={skill} />
+                      <span class="min-w-0 leading-snug">{skill}</span>
+                      <svg aria-hidden="true" class="skill-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14" />
+                        <path d="M13 6l6 6-6 6" />
+                      </svg>
+                    </button>
+                  ) : (
+                    <div class="skill-tile skill-tile-static">
+                      <SkillLogo name={skill} />
+                      <span class="min-w-0 leading-snug">{skill}</span>
+                    </div>
+                  );
+                })}
+              </div>
+            </article>
+          </div>
+        ))}
+      </div>
     </div>
   </section>
 

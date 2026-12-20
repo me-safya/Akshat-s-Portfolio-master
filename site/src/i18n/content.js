@@ -15,16 +15,16 @@ export const content = {
     },
     nav: [
       { id: "home", label: "Cooking" },
-      { id: "skills", label: "Inventory" },
       { id: "experience", label: "Journey" },
+      { id: "skills", label: "Inventory" },
       { id: "projects", label: "Side Quests" },
       { id: "contact", label: "Pigeon Post" },
     ],
     pagesLabel: "Sections",
     pages: [
       { id: "home", label: "Home" },
-      { id: "skills", label: "Inventory" },
       { id: "experience", label: "Journey" },
+      { id: "skills", label: "Inventory" },
       { id: "projects", label: "Side Quests & Pigeons" },
     ],
     hero: {
@@ -201,16 +201,16 @@ export const content = {
     },
     nav: [
       { id: "home", label: "Küche" },
-      { id: "skills", label: "Inventar" },
       { id: "experience", label: "Reise" },
+      { id: "skills", label: "Inventar" },
       { id: "projects", label: "Nebenquests" },
       { id: "contact", label: "Brieftaube" },
     ],
     pagesLabel: "Abschnitte",
     pages: [
       { id: "home", label: "Start" },
-      { id: "skills", label: "Inventar" },
       { id: "experience", label: "Reise" },
+      { id: "skills", label: "Inventar" },
       { id: "projects", label: "Nebenquests & Tauben" },
     ],
     hero: {
