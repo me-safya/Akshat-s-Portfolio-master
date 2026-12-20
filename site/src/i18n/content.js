@@ -34,6 +34,7 @@ export const content = {
       intro:
         "Berlin-based data wrangler. I take messy SAP and PLM data, give it a good scrub on Snowflake, and turn it into Streamlit apps and dashboards the Gas Insulated Switchgear team actually likes using. Background in data analysis, machine learning, and electronics. I work AI-native, so ideas go from napkin to working product embarrassingly fast.",
       primaryCta: "Say hi 👋",
+      photoCaption: "me in 2024 · fresh off the plane ✈",
     },
     skills: {
       title: "Inventory",
@@ -219,6 +220,7 @@ export const content = {
       intro:
         "Datenbändiger aus Berlin. Ich nehme chaotische SAP- und PLM-Daten, schrubbe sie auf Snowflake ordentlich durch und baue daraus Streamlit-Apps und Dashboards, die das Team für gasisolierte Schaltanlagen tatsächlich gern benutzt. Hintergrund in Datenanalyse, Machine Learning und Elektronik. Ich arbeite KI-nativ – Ideen werden bei mir peinlich schnell vom Bierdeckel zum fertigen Produkt.",
       primaryCta: "Sag Hallo 👋",
+      photoCaption: "ich in 2024 · frisch gelandet ✈",
     },
     skills: {
       title: "Inventar",

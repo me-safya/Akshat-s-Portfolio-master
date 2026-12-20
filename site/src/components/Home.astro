@@ -79,6 +79,12 @@ const tagChip =
       <div data-reveal="scale" style="--reveal-delay: 250ms" class="lg:order-2">
         <div class="profile-photo">
           <img src="/photo/akshat-safya.jpg" alt="Akshat Safya" width="500" height="500" />
+          <svg class="photo-caption" viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <path id="photo-arc" d="M 3,100 A 97,97 0 0 0 197,100" />
+            </defs>
+            <text><textPath href="#photo-arc" startOffset="50%" text-anchor="middle">{t.hero.photoCaption}</textPath></text>
+          </svg>
         </div>
       </div>
       <div class="lg:order-1">

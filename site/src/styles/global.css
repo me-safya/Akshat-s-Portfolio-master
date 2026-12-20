@@ -1213,3 +1213,26 @@ footer {
 .brand .sparkle-1 { font-size: 0.55em; top: -0.35em; left: -0.45em; }
 .brand .sparkle-3 { font-size: 0.5em; top: -0.3em; right: 1.6em; }
 .brand .sparkle-5 { font-size: 0.45em; bottom: -0.35em; right: 3.4em; }
+
+/* Small "me in 2024" caption curving along the bottom of the photo ring */
+.photo-caption {
+  position: absolute;
+  inset: -16%;
+  width: 132%;
+  height: 132%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.photo-caption text {
+  fill: var(--color-se-purple);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 1024px) {
+  .photo-caption text {
+    font-size: 8px;
+  }
+}
