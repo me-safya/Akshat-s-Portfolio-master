@@ -8,7 +8,7 @@
   --color-se-muted: #5c5670;
   --color-se-bright: #8c40de;
   --color-se-lavender: #c8a5ff;
-  --color-se-green: #1db44b;
+  --color-se-green: #1cb54a;
 }
 
 html {
@@ -221,10 +221,10 @@ html:not(.js) .heading::after {
 /* Pulsing "live" dot */
 @keyframes pulse-ring {
   0% {
-    box-shadow: 0 0 0 0 rgb(29 180 75 / 0.45);
+    box-shadow: 0 0 0 0 rgb(28 181 74 / 0.45);
   }
   100% {
-    box-shadow: 0 0 0 10px rgb(29 180 75 / 0);
+    box-shadow: 0 0 0 10px rgb(28 181 74 / 0);
   }
 }
 
@@ -272,7 +272,7 @@ html:not(.js) .heading::after {
 .btn-omterra:focus-visible {
   background-position: 100% 0;
   box-shadow:
-    0 0 0 3px rgb(29 180 75 / 0.35),
+    0 0 0 3px rgb(28 181 74 / 0.35),
     0 12px 28px -10px rgb(79 10 119 / 0.6);
 }
 
@@ -980,9 +980,40 @@ footer {
 }
 
 .contact-pill:hover {
-  border-color: #ffffff;
-  background: #ffffff;
-  color: var(--color-se-deep);
+  border-color: var(--color-se-lavender);
+  background: var(--color-se-lavender);
+  color: var(--color-se-purple);
+}
+
+/* Let's Connect band in Omterra purple, with the four-block brand stripe on top */
+.omterra-band {
+  background: linear-gradient(160deg, var(--color-se-purple) 0%, #3a0759 100%);
+}
+
+.omterra-band::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: linear-gradient(
+    90deg,
+    var(--color-se-purple) 0 50%,
+    var(--color-se-bright) 50% 70%,
+    var(--color-se-lavender) 70% 90%,
+    var(--color-se-green) 90% 100%
+  );
+}
+
+.omterra-band .spotlight-glow {
+  background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 50%), rgb(200 165 255 / 0.1), transparent 60%);
+}
+
+.omterra-band .contact-pill {
+  border-color: rgb(200 165 255 / 0.35);
+}
+
+.omterra-footer {
+  background: #3a0759;
 }
 
 /* Profile photo with a slowly rotating ring */
@@ -1050,7 +1081,7 @@ footer {
 .heart {
   width: 0.8rem;
   height: 0.8rem;
-  color: var(--color-se-bright);
+  color: var(--color-se-lavender);
   animation: heartbeat 1.6s ease-in-out infinite;
 }
 
