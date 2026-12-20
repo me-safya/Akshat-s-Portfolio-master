@@ -167,7 +167,9 @@ html:not(.js) .heading::after {
 }
 
 .heading-light::after {
-  background: linear-gradient(90deg, var(--color-se-lavender), var(--color-se-green));
+  bottom: -0.9rem;
+  width: 4.5rem;
+  background: linear-gradient(90deg, var(--color-se-bright), var(--color-se-lavender), var(--color-se-green));
 }
 
 /* Hero dot grid + cursor spotlight */
