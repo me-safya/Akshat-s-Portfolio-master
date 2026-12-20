@@ -338,7 +338,7 @@ article:hover .title-shimmer {
   width: 2px;
   height: 100%;
   border-radius: 2px;
-  background: linear-gradient(180deg, var(--color-se-green), var(--color-se-lavender), var(--color-se-bright), var(--color-se-purple));
+  background: linear-gradient(180deg, var(--color-se-purple), var(--color-se-bright), var(--color-se-lavender), var(--color-se-green));
   transform: scaleY(0);
   transform-origin: top;
 }
