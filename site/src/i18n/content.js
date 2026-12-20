@@ -81,7 +81,7 @@ export const content = {
           tags: ["Snowflake", "Streamlit", "Snowpark"],
         },
         {
-          title: "Supplier Intelligence Platform",
+          title: "SupplierLens",
           body: "Tracks delivery-reliability KPIs such as Liefertreue and Wunschtermintreue for 30 suppliers, built on Snowflake views over SAP MM purchasing data and already in use by the team.",
           tags: ["Snowflake", "SQL", "SAP MM"],
         },
@@ -265,7 +265,7 @@ export const content = {
           tags: ["Snowflake", "Streamlit", "Snowpark"],
         },
         {
-          title: "Supplier Intelligence Platform",
+          title: "SupplierLens",
           body: "Misst Liefer-KPIs wie Liefertreue und Wunschtermintreue für 30 Lieferanten – auf Basis von Snowflake-Views über SAP-MM-Einkaufsdaten und bereits im Einsatz im Team.",
           tags: ["Snowflake", "SQL", "SAP MM"],
         },
