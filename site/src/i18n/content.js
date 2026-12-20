@@ -186,7 +186,7 @@ export const content = {
     },
     contact: {
       title: "Let's Connect",
-      lead: "Open to conversations about data products, energy, and building faster with AI.",
+      lead: "Up for a chat about data, energy, building fast with AI… or just life. Slide in.",
     },
     footer: "Built with love",
   },
@@ -370,7 +370,7 @@ export const content = {
     },
     contact: {
       title: "Kontakt",
-      lead: "Offen für Gespräche über Datenprodukte, Energie und schnelleres Entwickeln mit KI.",
+      lead: "Lust auf einen Plausch über Daten, Energie, schnelles Bauen mit KI … oder einfach übers Leben? Schreib mir.",
     },
     footer: "Mit Liebe gebaut",
   },
