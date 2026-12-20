@@ -47,7 +47,7 @@ export const content = {
       prev: "Previous match",
       next: "Next match",
       close: "Close explorer",
-      kinds: { now: "Now", experience: "Experience", project: "Project" },
+      kinds: { now: "Fresh Build", experience: "Journey", project: "Side Quest" },
       groups: [
         {
           id: "data",
@@ -233,7 +233,7 @@ export const content = {
       prev: "Vorheriger Treffer",
       next: "Nächster Treffer",
       close: "Explorer schließen",
-      kinds: { now: "Aktuell", experience: "Erfahrung", project: "Projekt" },
+      kinds: { now: "Frisch gebaut", experience: "Reise", project: "Nebenquest" },
       groups: [
         {
           id: "data",
