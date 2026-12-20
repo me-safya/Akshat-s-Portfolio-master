@@ -257,6 +257,27 @@ html:not(.js) .heading::after {
   animation: shimmer 8s ease-in-out infinite;
 }
 
+/* Project title shimmer */
+.title-shimmer {
+  background: linear-gradient(
+    100deg,
+    var(--color-se-deep) 20%,
+    var(--color-se-purple) 40%,
+    var(--color-se-bright) 50%,
+    var(--color-se-purple) 60%,
+    var(--color-se-deep) 80%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 6s ease-in-out infinite;
+}
+
+article:hover .title-shimmer {
+  animation-duration: 1.6s;
+}
+
 /* Flip words */
 .flip-word {
   display: inline-block;
@@ -1028,6 +1049,7 @@ footer {
   .orb,
   .live-dot,
   .name-shimmer,
+  .title-shimmer,
   .heart,
   .timeline-dot.is-current-job.is-lit,
   html[data-skill-active] article[data-skills].is-match {

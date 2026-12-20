@@ -116,7 +116,7 @@ const tagChip =
               class="tilt flex h-full flex-col rounded-2xl border border-se-line bg-white/90 p-5 backdrop-blur"
             >
               <span class="text-xs font-semibold tabular-nums text-se-purple/50">{pad(i + 1)}</span>
-              <h3 class="mt-1.5 font-semibold">{item.title}</h3>
+              <h3 class="mt-1.5 text-2xl font-bold tracking-tight"><span class="title-shimmer">{item.title}</span></h3>
               <p class="mt-2 flex-1 text-sm leading-relaxed text-se-muted">{item.body}</p>
               <div class="mt-4 flex flex-wrap gap-2">
                 {item.tags.map((tag) => (
@@ -252,7 +252,7 @@ const tagChip =
               data-title={item.title}
               class="tilt flex h-full flex-col rounded-2xl border border-se-line bg-white p-6"
             >
-              <h3 class="text-lg font-semibold">{item.title}</h3>
+              <h3 class="text-2xl font-bold tracking-tight"><span class="title-shimmer">{item.title}</span></h3>
               <p class="mt-3 flex-1 text-sm leading-relaxed text-se-muted">{item.body}</p>
               <div class="mt-5 flex flex-wrap gap-2">
                 {item.tags.map((tag) => (
