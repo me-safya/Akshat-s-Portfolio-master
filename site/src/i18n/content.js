@@ -185,7 +185,7 @@ export const content = {
       ],
     },
     contact: {
-      title: "Say Hi",
+      title: "Pigeon Post",
       lead: "Up for a chat about data, energy, building fast with AI… or just life. Slide in.",
     },
     footer: "Built with love and questionable sleep hours",
@@ -369,7 +369,7 @@ export const content = {
       ],
     },
     contact: {
-      title: "Sag Hallo",
+      title: "Brieftaube",
       lead: "Lust auf einen Plausch über Daten, Energie, schnelles Bauen mit KI … oder einfach übers Leben? Schreib mir.",
     },
     footer: "Mit Liebe und fragwürdigen Schlafzeiten gebaut",
