@@ -162,7 +162,7 @@ export const content = {
           tags: ["Applied Machine Learning", "Python", "Statsmodels", "PCA", "Jupyter", "Git"],
         },
         {
-          title: "You Are Here 📍",
+          title: "Plot Twist: You're Looking At It",
           body: "Rebuilt from scratch in Astro with an EN/DE toggle, scroll-driven effects, and a live skill explorer, developed AI-native from the first line of code. Latest update: shipped at 1 a.m. over a voice call.",
           tags: ["Astro", "AI-Native Development", "Git"],
         },
@@ -185,7 +185,7 @@ export const content = {
       ],
     },
     contact: {
-      title: "Let's Hang Out",
+      title: "Say Hi",
       lead: "Up for a chat about data, energy, building fast with AI… or just life. Slide in.",
     },
     footer: "Built with love and questionable sleep hours",
@@ -346,7 +346,7 @@ export const content = {
           tags: ["Angewandtes Machine Learning", "Python", "Statsmodels", "PCA", "Jupyter", "Git"],
         },
         {
-          title: "Du bist hier 📍",
+          title: "Plot Twist: Du schaust gerade drauf",
           body: "Von Grund auf neu mit Astro gebaut, mit EN/DE-Umschaltung, scrollgesteuerten Effekten und einem Live-Skill-Explorer – von der ersten Codezeile an KI-nativ entwickelt. Letztes Update: um 1 Uhr nachts per Sprachanruf live gestellt.",
           tags: ["Astro", "KI-native Entwicklung", "Git"],
         },
@@ -369,7 +369,7 @@ export const content = {
       ],
     },
     contact: {
-      title: "Lass uns quatschen",
+      title: "Sag Hallo",
       lead: "Lust auf einen Plausch über Daten, Energie, schnelles Bauen mit KI … oder einfach übers Leben? Schreib mir.",
     },
     footer: "Mit Liebe und fragwürdigen Schlafzeiten gebaut",
