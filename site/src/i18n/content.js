@@ -172,6 +172,12 @@ export const content = {
       title: "Where I Learned Stuff",
       items: [
         {
+          degree: "Master in Management (M.Sc.), part-time",
+          school: "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+          period: "2026 – Present",
+          grade: "Currently enrolled (mostly for the Deutschlandticket. Don't tell anyone 🤫)",
+        },
+        {
           degree: "Master's Studies, Information and Communication Technology",
           school: "Friedrich-Alexander-Universität Erlangen-Nürnberg",
           period: "04/2024 – 08/2026",
@@ -356,6 +362,12 @@ export const content = {
     education: {
       title: "Wo ich was gelernt hab",
       items: [
+        {
+          degree: "Master in Management (M.Sc.), Teilzeit",
+          school: "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+          period: "2026 – heute",
+          grade: "Eingeschrieben (hauptsächlich fürs Deutschlandticket. Nicht weitersagen 🤫)",
+        },
         {
           degree: "Masterstudium Informations- und Kommunikationstechnik",
           school: "Friedrich-Alexander-Universität Erlangen-Nürnberg",
