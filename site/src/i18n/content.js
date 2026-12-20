@@ -14,7 +14,7 @@ export const content = {
         "Tech Lead at Omterra (formerly Siemens Energy) in Berlin, building internal data products with Snowflake, Streamlit, SQL, and Python.",
     },
     nav: [
-      { id: "home", label: "Cooking" },
+      { id: "home", label: "Fresh Builds" },
       { id: "experience", label: "Journey" },
       { id: "skills", label: "Inventory" },
       { id: "projects", label: "Side Quests" },
@@ -73,8 +73,8 @@ export const content = {
       ],
     },
     now: {
-      title: "What I'm Cooking",
-      lead: "Fresh out of the Gas Insulated Switchgear kitchen.",
+      title: "Fresh Builds",
+      lead: "Hot off the press from the Gas Insulated Switchgear team.",
       items: [
         {
           title: "OneTrack",
@@ -200,7 +200,7 @@ export const content = {
         "Tech Lead bei Omterra (ehemals Siemens Energy) in Berlin. Ich entwickle interne Datenprodukte mit Snowflake, Streamlit, SQL und Python.",
     },
     nav: [
-      { id: "home", label: "Küche" },
+      { id: "home", label: "Frisch gebaut" },
       { id: "experience", label: "Reise" },
       { id: "skills", label: "Inventar" },
       { id: "projects", label: "Nebenquests" },
@@ -259,8 +259,8 @@ export const content = {
       ],
     },
     now: {
-      title: "Was gerade auf dem Herd steht",
-      lead: "Frisch aus der Küche für gasisolierte Schaltanlagen.",
+      title: "Frisch gebaut",
+      lead: "Druckfrisch aus dem Team für gasisolierte Schaltanlagen.",
       items: [
         {
           title: "OneTrack",

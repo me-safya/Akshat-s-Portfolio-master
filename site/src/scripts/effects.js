@@ -400,10 +400,10 @@ function initScrollRows() {
   });
 }
 
-// CSS scroll snapping can't be limited to one page (it would block scrolling past Toolkit),
-// so the jump between page one and Toolkit is handled here and everything below scrolls freely
+// CSS scroll snapping can't be limited to one page (it would block scrolling past the second page),
+// so the jump between page one and whichever section comes next is handled here and everything below scrolls freely
 function initFirstPageJump() {
-  const next = document.getElementById("skills");
+  const next = document.getElementById("home")?.nextElementSibling;
   if (!next) return;
 
   const root = document.documentElement;
