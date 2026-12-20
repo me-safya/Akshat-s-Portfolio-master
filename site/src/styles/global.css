@@ -1,12 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  --color-se-purple: #4a2076;
-  --color-se-deep: #1b1534;
+  --color-se-purple: #4f0a77;
+  --color-se-deep: #1c0b2e;
   --color-se-tint: #f7f3fb;
   --color-se-line: #e7def0;
   --color-se-muted: #5c5670;
-  --color-se-bright: #a54ffd;
+  --color-se-bright: #8c40de;
+  --color-se-lavender: #c8a5ff;
+  --color-se-green: #1db44b;
 }
 
 html {
@@ -153,7 +155,7 @@ html.js [data-reveal].is-visible {
   width: 3rem;
   height: 4px;
   border-radius: 999px;
-  background: linear-gradient(90deg, var(--color-se-purple), var(--color-se-bright));
+  background: linear-gradient(90deg, var(--color-se-purple), var(--color-se-bright), var(--color-se-lavender), var(--color-se-green));
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.8s 0.25s cubic-bezier(0.2, 0.7, 0.2, 1);
@@ -165,7 +167,7 @@ html:not(.js) .heading::after {
 }
 
 .heading-light::after {
-  background: linear-gradient(90deg, var(--color-se-bright), #ffffff);
+  background: linear-gradient(90deg, var(--color-se-lavender), var(--color-se-green));
 }
 
 /* Hero dot grid + cursor spotlight */
@@ -187,7 +189,7 @@ html:not(.js) .heading::after {
 }
 
 .spotlight-glow {
-  background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 50%), rgb(165 79 253 / 0.22), transparent 60%);
+  background: radial-gradient(520px circle at var(--mx, 50%) var(--my, 50%), rgb(140 64 222 / 0.22), transparent 60%);
   opacity: 0;
   transition: opacity 0.5s;
 }
@@ -219,10 +221,10 @@ html:not(.js) .heading::after {
 /* Pulsing "live" dot */
 @keyframes pulse-ring {
   0% {
-    box-shadow: 0 0 0 0 rgb(74 32 118 / 0.4);
+    box-shadow: 0 0 0 0 rgb(29 180 75 / 0.45);
   }
   100% {
-    box-shadow: 0 0 0 10px rgb(74 32 118 / 0);
+    box-shadow: 0 0 0 10px rgb(29 180 75 / 0);
   }
 }
 
@@ -255,6 +257,23 @@ html:not(.js) .heading::after {
   background-clip: text;
   color: transparent;
   animation: shimmer 8s ease-in-out infinite;
+}
+
+/* Omterra-style primary button */
+.btn-omterra {
+  background: linear-gradient(100deg, var(--color-se-purple), var(--color-se-bright) 55%, var(--color-se-purple));
+  background-size: 200% 100%;
+  background-position: 0 0;
+  box-shadow: 0 10px 24px -10px rgb(79 10 119 / 0.55);
+  transition: background-position 0.5s ease, box-shadow 0.3s ease;
+}
+
+.btn-omterra:hover,
+.btn-omterra:focus-visible {
+  background-position: 100% 0;
+  box-shadow:
+    0 0 0 3px rgb(29 180 75 / 0.35),
+    0 12px 28px -10px rgb(79 10 119 / 0.6);
 }
 
 /* Project title shimmer */
@@ -304,7 +323,7 @@ article:hover .title-shimmer {
 .progress-bar {
   transform: scaleX(0);
   transform-origin: left;
-  background: linear-gradient(90deg, var(--color-se-purple), var(--color-se-bright));
+  background: linear-gradient(90deg, var(--color-se-purple), var(--color-se-bright), var(--color-se-lavender), var(--color-se-green));
 }
 
 .nav-link.is-active {
@@ -319,7 +338,7 @@ article:hover .title-shimmer {
   width: 2px;
   height: 100%;
   border-radius: 2px;
-  background: linear-gradient(180deg, var(--color-se-bright), var(--color-se-purple));
+  background: linear-gradient(180deg, var(--color-se-green), var(--color-se-lavender), var(--color-se-bright), var(--color-se-purple));
   transform: scaleY(0);
   transform-origin: top;
 }
@@ -355,12 +374,12 @@ html:not(.js) .timeline-dot {
 @keyframes match-pop {
   0% {
     box-shadow:
-      0 0 0 0 rgb(165 79 253 / 0.55),
+      0 0 0 0 rgb(140 64 222 / 0.55),
       0 0 0 2px var(--color-se-purple);
   }
   100% {
     box-shadow:
-      0 0 0 14px rgb(165 79 253 / 0),
+      0 0 0 14px rgb(140 64 222 / 0),
       0 0 0 2px var(--color-se-purple);
   }
 }
@@ -369,15 +388,15 @@ html[data-skill-active] article[data-skills].is-match {
   background: linear-gradient(180deg, #ffffff 40%, var(--color-se-tint));
   box-shadow:
     0 0 0 2px var(--color-se-purple),
-    0 24px 48px -20px rgb(74 32 118 / 0.45);
+    0 24px 48px -20px rgb(79 10 119 / 0.45);
   animation: match-pop 0.6s ease-out;
 }
 
 html[data-skill-active] article[data-skills].is-current {
   box-shadow:
     0 0 0 3px var(--color-se-bright),
-    0 0 0 8px rgb(165 79 253 / 0.22),
-    0 24px 48px -20px rgb(74 32 118 / 0.45);
+    0 0 0 8px rgb(140 64 222 / 0.22),
+    0 24px 48px -20px rgb(79 10 119 / 0.45);
 }
 
 .timeline-item {
@@ -401,19 +420,19 @@ html[data-skill-active] article[data-skills].is-current {
 html[data-skill-active] .timeline-item.is-match::before {
   border-color: var(--color-se-purple);
   background: var(--color-se-tint);
-  box-shadow: 0 24px 48px -28px rgb(74 32 118 / 0.45);
+  box-shadow: 0 24px 48px -28px rgb(79 10 119 / 0.45);
 }
 
 html[data-skill-active] .timeline-item.is-current::before {
   border-color: var(--color-se-bright);
   box-shadow:
-    0 0 0 6px rgb(165 79 253 / 0.2),
-    0 24px 48px -28px rgb(74 32 118 / 0.45);
+    0 0 0 6px rgb(140 64 222 / 0.2),
+    0 24px 48px -28px rgb(79 10 119 / 0.45);
 }
 
 html[data-skill-active] .timeline-item.is-match .timeline-dot {
   background: var(--color-se-purple);
-  box-shadow: 0 0 0 4px rgb(165 79 253 / 0.3);
+  box-shadow: 0 0 0 4px rgb(140 64 222 / 0.3);
 }
 
 .skill-chip {
@@ -461,7 +480,7 @@ html[data-skill-active] .timeline-item.is-match .timeline-dot {
     transform 0.12s ease-out,
     box-shadow 0.35s,
     background-color 0.35s;
-  box-shadow: 0 24px 48px -24px rgb(74 32 118 / 0.35);
+  box-shadow: 0 24px 48px -24px rgb(79 10 119 / 0.35);
 }
 
 .tilt::before {
@@ -469,7 +488,7 @@ html[data-skill-active] .timeline-item.is-match .timeline-dot {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: radial-gradient(360px circle at var(--gx, 50%) var(--gy, 50%), rgb(165 79 253 / 0.1), transparent 60%);
+  background: radial-gradient(360px circle at var(--gx, 50%) var(--gy, 50%), rgb(140 64 222 / 0.1), transparent 60%);
   opacity: 0;
   transition: opacity 0.3s;
   pointer-events: none;
@@ -494,15 +513,15 @@ html[data-skill-active] .timeline-item.is-match .timeline-dot {
 }
 
 .toolkit-card:hover {
-  border-color: rgb(74 32 118 / 0.3);
-  box-shadow: 0 24px 48px -28px rgb(74 32 118 / 0.35);
+  border-color: rgb(79 10 119 / 0.3);
+  box-shadow: 0 24px 48px -28px rgb(79 10 119 / 0.35);
 }
 
 .toolkit-glow {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(165 79 253 / 0.1), transparent 60%);
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgb(140 64 222 / 0.1), transparent 60%);
   opacity: 0;
   transition: opacity 0.4s;
 }
@@ -548,7 +567,7 @@ html[data-skill-active] .timeline-item.is-match .timeline-dot {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(105deg, transparent 35%, rgb(165 79 253 / 0.14) 50%, transparent 65%);
+  background: linear-gradient(105deg, transparent 35%, rgb(140 64 222 / 0.14) 50%, transparent 65%);
   transform: translateX(-120%);
   pointer-events: none;
 }
@@ -991,7 +1010,7 @@ footer {
   position: absolute;
   inset: -5px;
   border-radius: 999px;
-  background: conic-gradient(var(--color-se-purple), var(--color-se-bright), #ffffff, var(--color-se-purple));
+  background: conic-gradient(var(--color-se-purple), var(--color-se-bright), var(--color-se-lavender), var(--color-se-green), var(--color-se-purple));
   animation: ring-spin 9s linear infinite;
 }
 
@@ -1002,7 +1021,7 @@ footer {
   border-radius: 999px;
   border: 4px solid #ffffff;
   object-fit: cover;
-  box-shadow: 0 24px 48px -20px rgb(74 32 118 / 0.45);
+  box-shadow: 0 24px 48px -20px rgb(79 10 119 / 0.45);
 }
 
 @media (prefers-reduced-motion: reduce) {
