@@ -42,8 +42,12 @@ const tagChip =
 
 <header class="sticky top-0 z-40 h-16 border-b border-se-line bg-white/80 backdrop-blur">
   <nav class="mx-auto flex h-full max-w-5xl items-center justify-between px-6">
-    <a href={getRelativeLocaleUrl(lang)} class="font-semibold tracking-tight">
-      Akshat Safya
+    <a href={getRelativeLocaleUrl(lang)} class="brand name-wrap text-lg font-bold tracking-tight">
+      <span class="name-shimmer">Akshat Safya</span>
+      <span aria-hidden="true" class="wave">👋</span>
+      <span aria-hidden="true" class="sparkle sparkle-1">✦</span>
+      <span aria-hidden="true" class="sparkle sparkle-3">✦</span>
+      <span aria-hidden="true" class="sparkle sparkle-5">✦</span>
     </a>
     <div class="flex items-center gap-6 text-sm">
       {t.nav.map((item) => (
