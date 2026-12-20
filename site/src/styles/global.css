@@ -1055,6 +1055,19 @@ footer {
   box-shadow: 0 24px 48px -20px rgb(79 10 119 / 0.45);
 }
 
+/* A little goofy: the photo tilts and boops when you hover it */
+.profile-photo img {
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.profile-photo:hover img {
+  transform: rotate(-8deg);
+}
+
+.profile-photo:active img {
+  transform: rotate(6deg) scale(0.96);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .profile-photo::before {
     animation: none;
@@ -1120,5 +1133,14 @@ footer {
   .explorer.is-open .explorer-sheet,
   footer {
     transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-photo img,
+  .profile-photo:hover img,
+  .profile-photo:active img {
+    transition: none;
+    transform: none;
   }
 }

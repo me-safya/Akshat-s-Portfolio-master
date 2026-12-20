@@ -29,15 +29,15 @@ export const content = {
     ],
     hero: {
       eyebrow: "Tech Lead at Omterra (formerly Siemens Energy)",
-      greetings: ["Hello!", "Hallo!", "Namaste!"],
+      greetings: ["Hey there!", "Servus!", "Namaste!", "Yo!"],
       iam: "I'm",
       intro:
-        "Based in Berlin, I build internal data products on Snowflake and Streamlit for the Gas Insulated Switchgear product management team, covering the full path from raw SAP and PLM data to the pipelines, dashboards, and applications teams rely on every day. My background spans data analysis, machine learning, and electronics, and I work AI-native, using modern AI tools to turn ideas into working products fast.",
-      primaryCta: "Get in touch",
+        "Berlin-based data wrangler. I take messy SAP and PLM data, give it a good scrub on Snowflake, and turn it into Streamlit apps and dashboards the Gas Insulated Switchgear team actually likes using. Background in data analysis, machine learning, and electronics. I work AI-native, so ideas go from napkin to working product embarrassingly fast.",
+      primaryCta: "Say hi 👋",
     },
     skills: {
       title: "Toolkit",
-      hint: "Tap any skill to see everywhere I've used it.",
+      hint: "Tap any skill and I'll show you everywhere I've used it. Receipts included.",
       explorer: "Skill Explorer",
       launch: "Explore skills",
       pick: "Pick a skill to see everywhere I've used it.",
@@ -52,28 +52,28 @@ export const content = {
           id: "data",
           wide: true,
           name: "Data Platforms",
-          desc: "Where I spend most of my days.",
+          desc: "Where I spend most of my days (and some nights).",
           items: ["Snowflake", "Snowpark", "SQL", "SAP MM Data"],
         },
         {
           id: "ai",
           name: "AI",
-          desc: "From idea to working product, accelerated by AI.",
+          desc: "The robots do the boring bits. I do the fun bits.",
           items: ["Applied Machine Learning", "AI-Native Development"],
         },
-        { id: "languages", name: "Languages", desc: "Python first.", items: ["Python", "R", "C"] },
+        { id: "languages", name: "Languages", desc: "Python first. Always Python first.", items: ["Python", "R", "C"] },
         {
           id: "apps",
           name: "Apps and BI",
-          desc: "Turning data into something people use.",
+          desc: "Turning data into something people actually open.",
           items: ["Streamlit", "Power BI", "Tableau", "Salesforce"],
         },
-        { id: "tools", name: "Tools", desc: "The everyday kit.", items: ["Git", "Jupyter", "MS Office"] },
+        { id: "tools", name: "Tools", desc: "The everyday kit. No frills.", items: ["Git", "Jupyter", "MS Office"] },
       ],
     },
     now: {
-      title: "Currently Building",
-      lead: "What I'm working on in Product Management for Gas Insulated Switchgear.",
+      title: "What I'm Cooking",
+      lead: "Fresh out of the Gas Insulated Switchgear kitchen.",
       items: [
         {
           title: "OneTrack",
@@ -93,7 +93,7 @@ export const content = {
       ],
     },
     experience: {
-      title: "Experience",
+      title: "The Journey So Far",
       jobs: [
         {
           role: "Tech Lead (Software Developer)",
@@ -144,7 +144,7 @@ export const content = {
       ],
     },
     projects: {
-      title: "Projects",
+      title: "Side Quests",
       items: [
         {
           title: "Sales Performance Dashboard",
@@ -163,13 +163,13 @@ export const content = {
         },
         {
           title: "This Website",
-          body: "Rebuilt from scratch in Astro with an EN/DE toggle, scroll-driven effects, and a live skill explorer, developed AI-native from the first line of code.",
+          body: "Rebuilt from scratch in Astro with an EN/DE toggle, scroll-driven effects, and a live skill explorer, developed AI-native from the first line of code. Latest update: shipped at 1 a.m. over a voice call.",
           tags: ["Astro", "AI-Native Development", "Git"],
         },
       ],
     },
     education: {
-      title: "Education",
+      title: "Where I Learned Stuff",
       items: [
         {
           degree: "Master's Studies, Information and Communication Technology",
@@ -185,10 +185,10 @@ export const content = {
       ],
     },
     contact: {
-      title: "Let's Connect",
+      title: "Let's Hang Out",
       lead: "Up for a chat about data, energy, building fast with AI… or just life. Slide in.",
     },
-    footer: "Built with love",
+    footer: "Built with love and questionable sleep hours",
   },
 
   de: {
@@ -213,15 +213,15 @@ export const content = {
     ],
     hero: {
       eyebrow: "Tech Lead bei Omterra (ehemals Siemens Energy)",
-      greetings: ["Hallo!", "Hello!", "Namaste!"],
+      greetings: ["Servus!", "Hey!", "Namaste!", "Moin!"],
       iam: "Ich bin",
       intro:
-        "Von Berlin aus entwickle ich interne Datenprodukte auf Basis von Snowflake und Streamlit für das Produktmanagement gasisolierter Schaltanlagen – von SAP- und PLM-Rohdaten bis zu den Pipelines, Dashboards und Anwendungen, mit denen Teams täglich arbeiten. Mein Hintergrund umfasst Datenanalyse, Machine Learning und Elektronik, und ich arbeite KI-nativ: Mit modernen KI-Werkzeugen mache ich aus Ideen schnell funktionierende Produkte.",
-      primaryCta: "Kontakt aufnehmen",
+        "Datenbändiger aus Berlin. Ich nehme chaotische SAP- und PLM-Daten, schrubbe sie auf Snowflake ordentlich durch und baue daraus Streamlit-Apps und Dashboards, die das Team für gasisolierte Schaltanlagen tatsächlich gern benutzt. Hintergrund in Datenanalyse, Machine Learning und Elektronik. Ich arbeite KI-nativ – Ideen werden bei mir peinlich schnell vom Bierdeckel zum fertigen Produkt.",
+      primaryCta: "Sag Hallo 👋",
     },
     skills: {
       title: "Kenntnisse",
-      hint: "Wähle eine Kenntnis und sieh, wo ich sie überall eingesetzt habe.",
+      hint: "Tipp auf eine Kenntnis und ich zeig dir, wo ich sie überall eingesetzt habe. Mit Belegen.",
       explorer: "Skill-Explorer",
       launch: "Kenntnisse erkunden",
       pick: "Wähle eine Kenntnis, um zu sehen, wo ich sie überall eingesetzt habe.",
@@ -236,28 +236,28 @@ export const content = {
           id: "data",
           wide: true,
           name: "Datenplattformen",
-          desc: "Hier verbringe ich die meisten Tage.",
+          desc: "Hier verbringe ich die meisten Tage (und manche Nächte).",
           items: ["Snowflake", "Snowpark", "SQL", "SAP-MM-Daten"],
         },
         {
           id: "ai",
           name: "KI",
-          desc: "Von der Idee zum fertigen Produkt – beschleunigt durch KI.",
+          desc: "Die Roboter machen das Langweilige, ich den spaßigen Teil.",
           items: ["Angewandtes Machine Learning", "KI-native Entwicklung"],
         },
-        { id: "languages", name: "Sprachen", desc: "Python zuerst.", items: ["Python", "R", "C"] },
+        { id: "languages", name: "Sprachen", desc: "Python zuerst. Immer Python zuerst.", items: ["Python", "R", "C"] },
         {
           id: "apps",
           name: "Apps und BI",
-          desc: "Aus Daten wird etwas, das Menschen nutzen.",
+          desc: "Aus Daten wird etwas, das Leute wirklich öffnen.",
           items: ["Streamlit", "Power BI", "Tableau", "Salesforce"],
         },
-        { id: "tools", name: "Werkzeuge", desc: "Das tägliche Handwerkszeug.", items: ["Git", "Jupyter", "MS Office"] },
+        { id: "tools", name: "Werkzeuge", desc: "Das tägliche Handwerkszeug. Ohne Schnickschnack.", items: ["Git", "Jupyter", "MS Office"] },
       ],
     },
     now: {
-      title: "Woran ich gerade arbeite",
-      lead: "Aktuelle Themen im Produktmanagement für gasisolierte Schaltanlagen.",
+      title: "Was gerade auf dem Herd steht",
+      lead: "Frisch aus der Küche für gasisolierte Schaltanlagen.",
       items: [
         {
           title: "OneTrack",
@@ -277,7 +277,7 @@ export const content = {
       ],
     },
     experience: {
-      title: "Berufserfahrung",
+      title: "Mein bisheriger Weg",
       jobs: [
         {
           role: "Tech Lead (Softwareentwickler)",
@@ -328,7 +328,7 @@ export const content = {
       ],
     },
     projects: {
-      title: "Projekte",
+      title: "Nebenquests",
       items: [
         {
           title: "Sales-Performance-Dashboard",
@@ -347,13 +347,13 @@ export const content = {
         },
         {
           title: "Diese Website",
-          body: "Von Grund auf neu mit Astro gebaut, mit EN/DE-Umschaltung, scrollgesteuerten Effekten und einem Live-Skill-Explorer – von der ersten Codezeile an KI-nativ entwickelt.",
+          body: "Von Grund auf neu mit Astro gebaut, mit EN/DE-Umschaltung, scrollgesteuerten Effekten und einem Live-Skill-Explorer – von der ersten Codezeile an KI-nativ entwickelt. Letztes Update: um 1 Uhr nachts per Sprachanruf live gestellt.",
           tags: ["Astro", "KI-native Entwicklung", "Git"],
         },
       ],
     },
     education: {
-      title: "Ausbildung",
+      title: "Wo ich was gelernt hab",
       items: [
         {
           degree: "Masterstudium Informations- und Kommunikationstechnik",
@@ -369,9 +369,9 @@ export const content = {
       ],
     },
     contact: {
-      title: "Kontakt",
+      title: "Lass uns quatschen",
       lead: "Lust auf einen Plausch über Daten, Energie, schnelles Bauen mit KI … oder einfach übers Leben? Schreib mir.",
     },
-    footer: "Mit Liebe gebaut",
+    footer: "Mit Liebe und fragwürdigen Schlafzeiten gebaut",
   },
 };
