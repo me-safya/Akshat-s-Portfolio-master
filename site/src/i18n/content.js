@@ -96,7 +96,7 @@ export const content = {
       title: "Experience",
       jobs: [
         {
-          role: "Tech Lead",
+          role: "Tech Lead (Software Developer)",
           company: "Omterra (formerly Siemens Energy)",
           detail: "Product Management, Gas Insulated Switchgear",
           place: "Berlin, Germany",
@@ -280,7 +280,7 @@ export const content = {
       title: "Berufserfahrung",
       jobs: [
         {
-          role: "Tech Lead",
+          role: "Tech Lead (Softwareentwickler)",
           company: "Omterra (ehemals Siemens Energy)",
           detail: "Produktmanagement, gasisolierte Schaltanlagen",
           place: "Berlin, Deutschland",
