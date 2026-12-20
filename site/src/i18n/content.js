@@ -9,9 +9,9 @@ export const socials = [
 export const content = {
   en: {
     meta: {
-      title: "Akshat Safya – Software Developer",
+      title: "Akshat Safya – Tech Lead",
       description:
-        "Software Developer at Siemens Energy in Berlin, building internal data products with Snowflake, Streamlit, SQL, and Python.",
+        "Tech Lead at Omterra (formerly Siemens Energy) in Berlin, building internal data products with Snowflake, Streamlit, SQL, and Python.",
     },
     nav: [
       { id: "home", label: "Now" },
@@ -28,7 +28,7 @@ export const content = {
       { id: "projects", label: "Projects & Contact" },
     ],
     hero: {
-      eyebrow: "Software Developer at Siemens Energy",
+      eyebrow: "Tech Lead at Omterra (formerly Siemens Energy)",
       greetings: ["Hello!", "Hallo!", "Namaste!"],
       iam: "I'm",
       intro:
@@ -76,13 +76,13 @@ export const content = {
       lead: "What I'm working on in Product Management for Gas Insulated Switchgear.",
       items: [
         {
-          title: "Parts Overview Tool",
+          title: "OneTrack",
           body: "An internal data product built on Snowflake and Streamlit, designing and implementing both the data pipelines and application layer.",
           tags: ["Snowflake", "Streamlit", "Snowpark"],
         },
         {
-          title: "Supplier Performance Dashboard",
-          body: "Snowflake views over SAP MM purchasing data that track delivery-reliability KPIs such as Liefertreue and Wunschtermintreue.",
+          title: "Supplier Intelligence Platform",
+          body: "Tracks delivery-reliability KPIs such as Liefertreue and Wunschtermintreue for 30 suppliers, built on Snowflake views over SAP MM purchasing data and already in use by the team.",
           tags: ["Snowflake", "SQL", "SAP MM"],
         },
         {
@@ -96,8 +96,8 @@ export const content = {
       title: "Experience",
       jobs: [
         {
-          role: "Software Developer",
-          company: "Siemens Energy",
+          role: "Tech Lead",
+          company: "Omterra (formerly Siemens Energy)",
           detail: "Product Management, Gas Insulated Switchgear",
           place: "Berlin, Germany",
           period: "09/2026 – Present",
@@ -193,9 +193,9 @@ export const content = {
 
   de: {
     meta: {
-      title: "Akshat Safya – Softwareentwickler",
+      title: "Akshat Safya – Tech Lead",
       description:
-        "Softwareentwickler bei Siemens Energy in Berlin. Ich entwickle interne Datenprodukte mit Snowflake, Streamlit, SQL und Python.",
+        "Tech Lead bei Omterra (ehemals Siemens Energy) in Berlin. Ich entwickle interne Datenprodukte mit Snowflake, Streamlit, SQL und Python.",
     },
     nav: [
       { id: "home", label: "Aktuell" },
@@ -212,7 +212,7 @@ export const content = {
       { id: "projects", label: "Projekte & Kontakt" },
     ],
     hero: {
-      eyebrow: "Softwareentwickler bei Siemens Energy",
+      eyebrow: "Tech Lead bei Omterra (ehemals Siemens Energy)",
       greetings: ["Hallo!", "Hello!", "Namaste!"],
       iam: "Ich bin",
       intro:
@@ -260,13 +260,13 @@ export const content = {
       lead: "Aktuelle Themen im Produktmanagement für gasisolierte Schaltanlagen.",
       items: [
         {
-          title: "Parts-Overview-Tool",
+          title: "OneTrack",
           body: "Ein internes Datenprodukt auf Snowflake und Streamlit. Ich verantworte sowohl die Datenpipelines als auch die Anwendungsebene.",
           tags: ["Snowflake", "Streamlit", "Snowpark"],
         },
         {
-          title: "Lieferantenperformance-Dashboard",
-          body: "Snowflake-Views auf SAP-MM-Einkaufsdaten zur Messung von Liefer-KPIs wie Liefertreue und Wunschtermintreue.",
+          title: "Supplier Intelligence Platform",
+          body: "Misst Liefer-KPIs wie Liefertreue und Wunschtermintreue für 30 Lieferanten – auf Basis von Snowflake-Views über SAP-MM-Einkaufsdaten und bereits im Einsatz im Team.",
           tags: ["Snowflake", "SQL", "SAP MM"],
         },
         {
@@ -280,8 +280,8 @@ export const content = {
       title: "Berufserfahrung",
       jobs: [
         {
-          role: "Softwareentwickler",
-          company: "Siemens Energy",
+          role: "Tech Lead",
+          company: "Omterra (ehemals Siemens Energy)",
           detail: "Produktmanagement, gasisolierte Schaltanlagen",
           place: "Berlin, Deutschland",
           period: "09/2026 – heute",
