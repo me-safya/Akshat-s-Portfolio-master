@@ -408,8 +408,10 @@ function initFirstPageJump() {
 
   const root = document.documentElement;
   const largeScreen = window.matchMedia("(min-width: 768px) and (min-height: 560px)");
-  const enabled = () => largeScreen.matches && !root.classList.contains("explorer-open");
   const nextTop = () => next.getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(root).scrollPaddingTop) || 0);
+  // only jump when the whole first page fits on screen; otherwise the jump would skip its bottom part
+  const enabled = () =>
+    largeScreen.matches && !root.classList.contains("explorer-open") && nextTop() <= window.innerHeight + 2;
 
   let animating = false;
   let settleTimer;
